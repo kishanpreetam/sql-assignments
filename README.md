@@ -2,7 +2,7 @@
 
 MySQL queries on Sakila, MySQL's sample database for a film rental store.
 
-`sql_assignment_1.sql` has 15 query questions (Part 1) and 7 on built-in functions (Part 2). Each question is written as a comment.
+`sql_assignment_1.sql` has 15 query questions (Part 1) and 7 on built-in functions (Part 2). Each question is written as a comment above its query.
 
 ## How to run it
 
